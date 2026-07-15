@@ -1,0 +1,8 @@
+{
+  "name": "Remix: CareerLaunch Academy",
+  "description": "A premium placement preparation academy providing aptitude training, coding courses, resume building, mock interviews, and career guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
